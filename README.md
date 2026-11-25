@@ -1,6 +1,3 @@
-# Healthcare-Management-System
-A C++ Healthcare Management System implementing binary file processing, fixed-length records, primary and secondary indexing, AVAIL LIST management, and a query engine for managing doctors and appointments.
-
 # Healthcare Management System
 
 A C++-based healthcare management system that stores doctor and appointment records in binary files using fixed-length records, primary and secondary indexing, and an AVAIL list for efficient record management.
